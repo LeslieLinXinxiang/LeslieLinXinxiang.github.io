@@ -145,6 +145,15 @@ h3 {
   object-position: center 49%;
   border-radius: 0.5rem;
 }
+.hero .portrait-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+  font-weight: 650;
+}
 .section {
   padding-block: 3.5rem;
 }
@@ -393,8 +402,10 @@ th {
     padding-block: 2rem;
     gap: 1rem;
   }
-  .hero .portrait {
+  .hero .portrait-profile {
     width: 7.5rem;
+  }
+  .hero .portrait {
     aspect-ratio: 1;
   }
   .hero .affiliation {
