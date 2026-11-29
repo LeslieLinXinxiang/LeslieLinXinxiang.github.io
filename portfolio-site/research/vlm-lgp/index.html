@@ -54,8 +54,10 @@
           <h1>VLM-LGP · Graph-Guided Robotic Assembly</h1>
           <p class="meta">First author · Manuscript submitted to IEEE RA-L</p>
           <p class="lead">
-            From a target image to a long-horizon assembly plan using
-            vision-language reasoning and geometric motion planning.
+            VLM-LGP addresses a gap between inferring how parts fit together and
+            executing that sequence under physical constraints. The framework
+            takes a target assembly image and produces a plan the robot can
+            execute.
           </p>
           <div class="links">
             <a href="https://github.com/LeslieLinXinxiang/VLM-LGP">Code</a>
@@ -76,20 +78,34 @@
         <section aria-labelledby="method">
           <h2 id="method">Method</h2>
           <p>
-            A vision-language model builds a validated graph of part
-            dependencies from a target image. The system decomposes the graph
-            into shorter assembly plans and ranks candidate parts by
-            reachability and manipulability. Logic-Geometric Programming then
-            plans motion with kinematic constraints and collision checks focused
-            on nearby obstacles.
+            A vision-language model extracts and validates an assembly graph
+            from the target image. The graph records dependencies between parts
+            and is split into short plans that preserve assembly order. During
+            execution, the system matches each required part to an object in the
+            scene and ranks candidate objects by accessibility, reachability,
+            and manipulability.
           </p>
           <p>
-            I implemented C++ planning components and ran baseline comparisons
-            and ablations across task sizes and scene configurations.
+            Logic-Geometric Programming (LGP) computes the robot motion for each
+            short plan subject to kinematic and collision constraints. An
+            active-constraint strategy restricts collision checks to nearby
+            obstacles for each motion segment, reducing the size of the
+            optimization problem.
+          </p>
+          <p>
+            For this first-author study, I implemented planning components in
+            C++ and ran baseline comparisons and ablations across task sizes and
+            scene configurations.
           </p>
         </section>
         <section aria-labelledby="evaluation">
           <h2 id="evaluation">Simulation results</h2>
+          <p>
+            The evaluation varied the number of parts and whether the scene
+            contained redundant objects. Block stacking tests sequential
+            placement, while the Functional Manipulation Benchmark includes
+            constrained insertion.
+          </p>
           <div class="table-wrap">
             <table>
               <thead>

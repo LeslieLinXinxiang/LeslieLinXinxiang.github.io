@@ -131,11 +131,13 @@
                 First author · Manuscript submitted to IEEE RA-L
               </p>
               <p>
-                A vision-language model infers part dependencies from a target
-                image, and Logic-Geometric Programming uses that graph to plan
-                assembly motions. Task success ranged from 88% to 100% in
-                simulation (50 trials per setting). We also demonstrated
-                assembly on a Franka Emika Panda.
+                VLM-LGP plans multi-step robotic assembly from a target image. A
+                vision-language model extracts dependencies between parts, which
+                the system maps to reachable objects in the scene.
+                Logic-Geometric Programming computes motions subject to
+                kinematic and collision constraints. Task success ranged from
+                88% to 100% in simulation, with 50 trials per setting. Assembly
+                was also demonstrated on a Franka Emika Panda.
               </p>
               <div class="links">
                 <a href="/research/vlm-lgp/">Project details</a>
@@ -168,10 +170,12 @@
                 2026–present
               </p>
               <p>
-                I worked on value-guided post-training, residual reinforcement
-                learning, and future-state prediction for laboratory rack
-                manipulation. On the team’s precision placement task, the
-                two-stage policy reached 92% success over 50 robot trials,
+                This internship project adapted published robot-learning methods
+                to laboratory rack manipulation, from estimating task success to
+                anticipating failures during execution. A two-stage policy used
+                supervised fine-tuning for grasp and transport and residual
+                reinforcement learning for the final insertion. The team’s
+                policy achieved 92% success over 50 precision placement trials,
                 compared with 40% for the supervised fine-tuning baseline.
               </p>
               <div class="links">
@@ -203,9 +207,11 @@
                 University–industry collaboration · Dec 2025–Apr 2026
               </p>
               <p>
-                I integrated vision-language task reasoning with a JAKA Zu3 arm
-                and Linkerhand O6. Visual checks detect a failed grasp and
-                trigger replanning, as shown in the robot demonstration.
+                Linkerbot combines vision-language task reasoning with geometric
+                motion planning for a JAKA arm and dexterous hand. Camera
+                feedback checks whether the robot has successfully grasped the
+                object before it continues. A failed check triggers replanning,
+                and the robot demonstration shows recovery from a failed grasp.
               </p>
               <div class="links">
                 <a href="/research/linkerbot/">Project details</a>
@@ -248,10 +254,11 @@
                 >
               </h3>
               <p>
-                I used geometric planning to choose grasps and approach poses
-                for a robot that removes finished prints, allowing the printer
-                to start its next job unattended. The plans account for both
-                collisions and reachability.
+                Auto Harvest uses a robot to remove completed prints and clear
+                the build plate for the next job. The geometric planner selects
+                grasp points and approach poses while checking reachability and
+                collisions around the printer. The demonstration shows part
+                removal on the physical setup.
               </p>
             </div>
           </article>
@@ -275,9 +282,11 @@
                 >
               </h3>
               <p>
-                I designed the linkage and drivetrain, derived a dynamics model
-                from CAD, and tuned LQR and virtual model controllers on the
-                physical prototype.
+                This prototype uses a five-bar linkage and a wheeled drivetrain
+                to study balance and leg-height control. A dynamics model
+                derived from CAD informed the design of the linear quadratic
+                regulator and virtual model controller, which were tuned on the
+                physical robot.
               </p>
             </div>
           </article>
@@ -302,8 +311,9 @@
               </h3>
               <p class="meta">Industry collaboration with Leaderdrive</p>
               <p>
-                I contributed to joint module design and helped deploy
-                locomotion algorithms on the bipedal robot.
+                For a bipedal platform developed with Leaderdrive, the work
+                covered mechanical joint module design and support for deploying
+                locomotion algorithms on hardware.
               </p>
             </div>
           </article>
@@ -328,9 +338,11 @@
               </h3>
               <p class="meta">Dreame · 2024–2025 · 250,000+ units shipped</p>
               <p>
-                I led mechanical work on the cutting deck from prototype to mass
-                production, including dynamic balancing, IPX6 sealing, and
-                vibration compensation.
+                The cutting deck had to limit vibration while maintaining
+                balance and water resistance in outdoor operation. The
+                mechanical work covered structural design, dynamic balancing,
+                IPX6 sealing, and vibration compensation from prototype through
+                pilot production and mass production.
               </p>
             </div>
           </article>
@@ -357,9 +369,10 @@
                 EcoFlow · 2022–2023 · CES Innovation Award 2023
               </p>
               <p>
-                I led work on the lawn-cleaner subassembly and built a test rig
-                to diagnose failures. Changing the worm-gear material extended
-                gearbox service life by 40%.
+                Work on the lawn-cleaner subassembly combined mechanical design
+                with durability testing. An automated rig helped identify
+                failures in the lifting mechanism, and changing the gearbox’s
+                worm-gear material extended its service life by 40%.
               </p>
             </div>
           </article>
@@ -384,9 +397,9 @@
               </h3>
               <p class="meta">Laifen · 2023–2024</p>
               <p>
-                A Scotch yoke, cam, and coil spring counterbalance the load for
-                one-handed height adjustment. The mechanism was used in five
-                products in development.
+                A Scotch yoke, cam, and coil spring counterbalance the load
+                throughout the height adjustment, allowing one-handed operation.
+                Laifen used the mechanism in five products in development.
               </p>
             </div>
           </article>

@@ -57,8 +57,10 @@
             2026–present
           </p>
           <p class="lead">
-            Adapting robot-learning methods for laboratory rack grasping and
-            precision placement on real hardware.
+            Laboratory rack manipulation combines grasping and transport with a
+            placement step that requires tighter tolerances. This XtalPi project
+            adapts published robot-learning methods for value-guided policy
+            training, precision insertion, and early warning on real hardware.
           </p>
         </div>
       </header>
@@ -69,20 +71,22 @@
           <a href="#lawam">LaWAM</a>
         </nav>
         <p>
-          The figures and robot demonstrations are from the XtalPi team. The
-          experiments adapt published methods to the team's rack manipulation
-          tasks.
+          My internship work covered data curation and value model training,
+          development of a two-stage placement policy, and deployment of a
+          lightweight future-state predictor. The figures and robot
+          demonstrations are from the XtalPi team.
         </p>
 
         <section aria-labelledby="recap">
           <h2 id="recap">RECAP · Value-guided post-training</h2>
           <p>
-            We adapted <a href="https://arxiv.org/abs/2511.14759">RECAP</a> to
-            guide policy updates for rack manipulation. I curated 251
-            teleoperation demonstrations, 62 successful and 97 failed rollouts,
-            and 80 human intervention records. I trained a frame-level value
-            model with Monte Carlo returns and used its predictions to guide
-            advantage-conditioned policy updates.
+            The rack manipulation experiments adapted
+            <a href="https://arxiv.org/abs/2511.14759">RECAP</a> to guide policy
+            updates with an estimate of future task success. The training data
+            included 251 teleoperation demonstrations, 62 successful and 97
+            failed rollouts, and 80 human intervention records. A frame-level
+            value model was trained on Monte Carlo returns. Its predictions
+            guided advantage-conditioned updates to the policy.
           </p>
           <div class="media-grid">
             <figure class="media">
@@ -213,12 +217,12 @@
         <section aria-labelledby="rl-token">
           <h2 id="rl-token">RL Token · Precision placement</h2>
           <p>
-            We adapted
-            <a href="https://arxiv.org/abs/2604.23073">RL Token</a> to a π0.5
-            policy for picking up a rack and inserting it into a holder. I built
-            a two-stage policy that used supervised fine-tuning for grasp and
-            transport, followed by TD3-based residual reinforcement learning for
-            the final insertion.
+            The team adapted
+            <a href="https://arxiv.org/abs/2604.23073">RL Token</a> for precise
+            rack insertion with a π0.5 policy. Supervised fine-tuning handled
+            grasp and transport. A residual policy trained with TD3 then refined
+            the action during insertion, when small pose errors can prevent the
+            rack from fitting into the holder.
           </p>
           <p>
             On the team’s precision placement task, the adaptation achieved 92%
@@ -337,11 +341,12 @@
         <section aria-labelledby="lawam">
           <h2 id="lawam">LaWAM · Future-state prediction</h2>
           <p>
-            We adapted <a href="https://arxiv.org/abs/2606.15768">LaWAM</a> to
-            study whether predictions of future robot states could help detect
-            impending failures. I deployed a lightweight predictor, compared its
-            predictions with observed trajectories to support early warning and
-            replanning, and evaluated single-camera and four-camera inputs.
+            The <a href="https://arxiv.org/abs/2606.15768">LaWAM</a> adaptation
+            investigated whether future-state estimates could flag a likely
+            failure during execution. A lightweight predictor ran on the robot,
+            and predicted states were compared with observed policy trajectories
+            to support early warning and replanning. The evaluation compared
+            single-camera and four-camera inputs.
           </p>
           <div class="media-grid">
             <figure class="media">

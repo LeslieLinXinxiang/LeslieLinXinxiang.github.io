@@ -56,8 +56,9 @@
             University–industry collaboration · Dec 2025–Apr 2026
           </p>
           <p class="lead">
-            A real-robot manipulation system that uses visual feedback to detect
-            failed grasps and replan.
+            Linkerbot is a multi-step manipulation system that checks the
+            outcome of each grasp and replans when visual feedback indicates a
+            failure.
           </p>
           <div class="links">
             <a href="https://github.com/LeslieLinXinxiang/Linkerbot-project"
@@ -67,12 +68,22 @@
         </div>
       </header>
       <div class="detail">
-        <p>
-          I integrated vision-language task reasoning with a JAKA Zu3 arm and
-          Linkerhand O6. The system uses visual checks to detect grasp errors
-          and trigger replanning. I also worked on eye-to-hand calibration,
-          kinematic integration, and approach pose adjustments.
-        </p>
+        <section aria-labelledby="integration">
+          <h2 id="integration">System integration</h2>
+          <p>
+            The platform combines a JAKA Zu3 arm, a Linkerhand O6 dexterous
+            hand, and a RealSense D435 camera. Vision-language reasoning
+            proposes task steps, and MoveIt plans the corresponding robot
+            motion. The system also supports switching grasp modes and adjusting
+            the approach pose.
+          </p>
+          <p>
+            My work on the joint university–industry project covered eye-to-hand
+            calibration, kinematic integration, and implementation of visual
+            execution checks. When a grasp fails or the scene changes, the
+            checks can trigger replanning before the robot continues.
+          </p>
+        </section>
         <section aria-labelledby="linkerbot-demo">
           <h2 id="linkerbot-demo">Recovering from a failed grasp</h2>
           <figure class="media">
