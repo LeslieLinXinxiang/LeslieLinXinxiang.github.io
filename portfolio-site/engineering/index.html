@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engineering · Xinxiang Lin</title>
+    <meta
+      name="description"
+      content="Personal robotics builds, consumer robotics engineering, and granted utility model patents."
+    />
+    <link
+      rel="canonical"
+      href="https://leslielinxinxiang.github.io/engineering/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Engineering · Xinxiang Lin" />
+    <meta
+      property="og:description"
+      content="Personal robotics builds, consumer robotics engineering, and granted utility model patents."
+    />
+    <meta
+      property="og:url"
+      content="https://leslielinxinxiang.github.io/engineering/"
+    />
+    <meta
+      property="og:image"
+      content="https://leslielinxinxiang.github.io/assets/portrait.webp"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">Xinxiang Lin</a>
+        <nav aria-label="Main navigation">
+          <a href="/#research">Research</a>
+          <a href="/engineering/">Engineering</a>
+          <a href="/cv/">CV</a>
+          <a href="https://github.com/LeslieLinXinxiang">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="detail-head">
+        <div class="wrap">
+          <div class="breadcrumb"><a href="/">Home</a> / Engineering</div>
+          <h1>Engineering</h1>
+          <p class="meta">Personal projects · Industry experience · Patents</p>
+          <p class="lead">
+            Personal robotics builds, consumer robotics engineering, and granted
+            utility model patents.
+          </p>
+        </div>
+      </header>
+      <div class="detail">
+        <nav class="links section-nav" aria-label="Engineering sections">
+          <a href="#personal">Personal projects</a>
+          <a href="#industry">Industry experience</a>
+          <a href="#patents">Patents</a>
+        </nav>
+
+        <section aria-labelledby="personal">
+          <h2 id="personal">Personal projects</h2>
+          <h3>Auto Harvest · Automated Part Ejection for 3D Printing</h3>
+          <p>
+            The system removes finished parts so a printer can start the next
+            job unattended. I used geometric planning to choose grasps and
+            approach poses subject to collision and reachability constraints.
+          </p>
+          <details>
+            <summary>Part ejection demonstration</summary>
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                aria-label="Removing a finished part from the printer."
+              >
+                <source src="/assets/auto-harvest.mp4" type="video/mp4" />
+                <a href="/assets/auto-harvest.mp4">Download the video</a>
+              </video>
+              <figcaption>
+                Removing a finished part from the printer.
+              </figcaption>
+            </figure>
+          </details>
+          <h3>Five-Bar Wheel-Legged Balancing Robot</h3>
+          <p>
+            I designed the linkage, drivetrain, and motor configuration, built a
+            dynamics model from CAD, and tuned LQR and virtual model controllers
+            on the physical robot.
+          </p>
+          <details>
+            <summary>Robot photograph</summary>
+            <figure class="media">
+              <img
+                src="/assets/five-bar.webp"
+                alt="Five-bar wheel-legged balancing robot hardware."
+                loading="lazy"
+              />
+              <figcaption>
+                Five-bar wheel-legged balancing robot hardware.
+              </figcaption>
+            </figure>
+          </details>
+        </section>
+
+        <section aria-labelledby="industry">
+          <h2 id="industry">Industry experience</h2>
+          <h3>Bipedal Humanoid · Mechatronics and Locomotion</h3>
+          <p class="meta">Industry collaboration with Leaderdrive</p>
+          <p>
+            I worked on joint module design for a bipedal platform and helped
+            deploy locomotion algorithms on the physical robot.
+          </p>
+          <details>
+            <summary>Bipedal platform photograph</summary>
+            <figure class="media">
+              <img
+                src="/assets/bipedal-platform.webp"
+                alt="Bipedal platform developed in collaboration with Leaderdrive."
+                loading="lazy"
+              />
+              <figcaption>
+                Bipedal platform developed in collaboration with Leaderdrive.
+              </figcaption>
+            </figure>
+          </details>
+          <h3>MOVA 1000/600 · Robotic Lawn Mower</h3>
+          <p class="meta">Dreame · 2024–2025 · 250,000+ units shipped</p>
+          <p>
+            I led mechanical work on the cutting deck through prototype, pilot
+            run, and mass production. This included structural design, dynamic
+            balancing, IPX6 sealing, and vibration compensation.
+          </p>
+          <details>
+            <summary>MOVA design and testing images</summary>
+            <div class="media-grid">
+              <figure class="media">
+                <img
+                  src="/assets/mova-1.webp"
+                  alt="MOVA cutting deck project image."
+                  loading="lazy"
+                />
+                <figcaption>MOVA cutting deck project image.</figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/mova-2.webp"
+                  alt="MOVA prototype and development image."
+                  loading="lazy"
+                />
+                <figcaption>MOVA prototype and development image.</figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/mova-3.webp"
+                  alt="MOVA engineering reference."
+                  loading="lazy"
+                />
+                <figcaption>MOVA engineering reference.</figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/mova-4.webp"
+                  alt="MOVA platform project image."
+                  loading="lazy"
+                />
+                <figcaption>MOVA platform project image.</figcaption>
+              </figure>
+            </div>
+          </details>
+          <h3>BLADE · Robotic Lawn Mower &amp; Lawn Cleaner</h3>
+          <p class="meta">EcoFlow · 2022–2023 · CES Innovation Award 2023</p>
+          <p>
+            I led work on the lawn-cleaner subassembly and built a test rig to
+            identify failure modes. A worm-gear material change extended gearbox
+            service life by 40%.
+          </p>
+          <details>
+            <summary>BLADE design and testing images</summary>
+            <div class="media-grid">
+              <figure class="media">
+                <img
+                  src="/assets/blade-1.webp"
+                  alt="BLADE engineering project image."
+                  loading="lazy"
+                />
+                <figcaption>BLADE engineering project image.</figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/blade-2.webp"
+                  alt="BLADE product and development image."
+                  loading="lazy"
+                />
+                <figcaption>BLADE product and development image.</figcaption>
+              </figure>
+            </div>
+          </details>
+          <h3>Constant-Force Lifting Mechanism</h3>
+          <p class="meta">
+            Laifen · 2023–2024 · Used in five products in development
+          </p>
+          <p>
+            A Scotch yoke, cam, and coil spring counterbalance the load for
+            one-handed height adjustment.
+          </p>
+          <details>
+            <summary>Mechanism image</summary>
+            <figure class="media">
+              <img
+                src="/assets/constant-force.webp"
+                alt="Constant-force lifting mechanism."
+                loading="lazy"
+              />
+              <figcaption>Constant-force lifting mechanism.</figcaption>
+            </figure>
+          </details>
+        </section>
+
+        <section aria-labelledby="patents">
+          <h2 id="patents">Patents</h2>
+          <p>
+            Six granted Chinese utility model patents in consumer robotics and
+            portable power products. I am the first inventor on five.
+          </p>
+          <ul class="items">
+            <li>
+              <a href="/assets/CN202320498391.pdf">CN202320498391 (PDF)</a>
+            </li>
+            <li>
+              <a href="/assets/CN202320571565.pdf">CN202320571565 (PDF)</a>
+            </li>
+            <li>
+              <a href="/assets/CN202320574400.pdf">CN202320574400 (PDF)</a>
+            </li>
+            <li>
+              <a href="/assets/CN202320589748.pdf">CN202320589748 (PDF)</a>
+            </li>
+            <li>
+              <a href="/assets/CN202420998035.pdf">CN202420998035 (PDF)</a>
+            </li>
+            <li>
+              <a href="/assets/CN202320491229.pdf">CN202320491229 (PDF)</a>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Xinxiang Lin · University of Macau</span>
+        <a href="mailto:Leslie.Linxinxiang@connect.um.edu.mo">Email</a>
+      </div>
+    </footer>
+  </body>
+</html>

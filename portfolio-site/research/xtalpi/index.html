@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XtalPi · Learning-Based Precision Manipulation · Xinxiang Lin</title>
+    <meta
+      name="description"
+      content="Adapting robot-learning methods for laboratory rack grasping and precision placement on real hardware."
+    />
+    <link
+      rel="canonical"
+      href="https://leslielinxinxiang.github.io/research/xtalpi/"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="XtalPi · Learning-Based Precision Manipulation · Xinxiang Lin"
+    />
+    <meta
+      property="og:description"
+      content="Adapting robot-learning methods for laboratory rack grasping and precision placement on real hardware."
+    />
+    <meta
+      property="og:url"
+      content="https://leslielinxinxiang.github.io/research/xtalpi/"
+    />
+    <meta
+      property="og:image"
+      content="https://leslielinxinxiang.github.io/assets/xtalpi-preview.webp"
+    />
+    <link rel="stylesheet" href="/assets/site.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="/">Xinxiang Lin</a>
+        <nav aria-label="Main navigation">
+          <a href="/#research">Research</a>
+          <a href="/engineering/">Engineering</a>
+          <a href="/cv/">CV</a>
+          <a href="https://github.com/LeslieLinXinxiang">GitHub</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="detail-head">
+        <div class="wrap">
+          <div class="breadcrumb">
+            <a href="/#research">Research</a> / Project details
+          </div>
+          <h1>XtalPi · Learning-Based Precision Manipulation</h1>
+          <p class="meta">
+            Algorithm Engineer Intern · Embodied Intelligence R&amp;D · Jun
+            2026–present
+          </p>
+          <p class="lead">
+            Adapting robot-learning methods for laboratory rack grasping and
+            precision placement on real hardware.
+          </p>
+        </div>
+      </header>
+      <div class="detail">
+        <nav class="links section-nav" aria-label="XtalPi project sections">
+          <a href="#recap">RECAP</a>
+          <a href="#rl-token">RL Token</a>
+          <a href="#lawam">LaWAM</a>
+        </nav>
+        <p>
+          The figures and robot demonstrations are from the XtalPi team. The
+          experiments adapt published methods to the team's rack manipulation
+          tasks.
+        </p>
+
+        <section aria-labelledby="recap">
+          <h2 id="recap">RECAP · Value-guided post-training</h2>
+          <p>
+            We adapted <a href="https://arxiv.org/abs/2511.14759">RECAP</a> to
+            guide policy updates for rack manipulation. I curated 251
+            teleoperation demonstrations, 62 successful and 97 failed rollouts,
+            and 80 human intervention records. I trained a frame-level value
+            model with Monte Carlo returns and used its predictions to guide
+            advantage-conditioned policy updates.
+          </p>
+          <div class="media-grid">
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-recap-positive-condition-preview.webp"
+                aria-label="Positive conditioning on the real robot."
+              >
+                <source
+                  src="/assets/xtalpi-recap-positive-condition.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-recap-positive-condition.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>Positive conditioning on the real robot.</figcaption>
+            </figure>
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-recap-negative-condition-preview.webp"
+                aria-label="Negative conditioning on the real robot."
+              >
+                <source
+                  src="/assets/xtalpi-recap-negative-condition.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-recap-negative-condition.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>Negative conditioning on the real robot.</figcaption>
+            </figure>
+          </div>
+          <details>
+            <summary>Value learning and additional rollouts</summary>
+            <div class="media-grid three">
+              <figure class="media">
+                <img
+                  src="/assets/xtalpi-recap-value-model.webp"
+                  alt="Value predictions for successful and failed trajectories"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Value predictions for successful and failed trajectories
+                </figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/xtalpi-recap-advantage-labels.webp"
+                  alt="Distribution of advantage labels"
+                  loading="lazy"
+                />
+                <figcaption>Distribution of advantage labels</figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/xtalpi-recap-post-sft-loss.webp"
+                  alt="Loss during advantage-conditioned post-training"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Loss during advantage-conditioned post-training
+                </figcaption>
+              </figure>
+            </div>
+            <div class="media-grid three">
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Offline rollout showing a failure."
+                >
+                  <source
+                    src="/assets/xtalpi-recap-negative-rollout.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-recap-negative-rollout.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Offline rollout showing a failure.</figcaption>
+              </figure>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Offline rollout showing a success."
+                >
+                  <source
+                    src="/assets/xtalpi-recap-positive-rollout.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-recap-positive-rollout.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Offline rollout showing a success.</figcaption>
+              </figure>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Additional rollout on the real robot."
+                >
+                  <source
+                    src="/assets/xtalpi-recap-real-rollout.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-recap-real-rollout.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Additional rollout on the real robot.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </section>
+
+        <section aria-labelledby="rl-token">
+          <h2 id="rl-token">RL Token · Precision placement</h2>
+          <p>
+            We adapted
+            <a href="https://arxiv.org/abs/2604.23073">RL Token</a> to a π0.5
+            policy for picking up a rack and inserting it into a holder. I built
+            a two-stage policy that used supervised fine-tuning for grasp and
+            transport, followed by TD3-based residual reinforcement learning for
+            the final insertion.
+          </p>
+          <p>
+            On the team’s precision placement task, the adaptation achieved 92%
+            success over 50 robot trials, compared with 40% for the supervised
+            fine-tuning baseline.
+          </p>
+          <div class="media-grid">
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-rlt-pi05-baseline-preview.webp"
+                aria-label="Supervised fine-tuning baseline."
+              >
+                <source
+                  src="/assets/xtalpi-rlt-pi05-baseline.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-rlt-pi05-baseline.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>Supervised fine-tuning baseline.</figcaption>
+            </figure>
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-preview.webp"
+                aria-label="Placement-stage reinforcement learning."
+              >
+                <source
+                  src="/assets/xtalpi-rlt-placement-training.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-rlt-placement-training.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>Placement-stage reinforcement learning.</figcaption>
+            </figure>
+          </div>
+          <details>
+            <summary>
+              Training analysis and additional robot demonstrations
+            </summary>
+            <p>
+              The team studied a compact RL interface and lightweight
+              actor-critic refinement for placement. Robot integration included
+              multi-camera observations, demonstration replay, human takeover,
+              action smoothing, and timing alignment.
+            </p>
+            <div class="media-grid">
+              <figure class="media">
+                <img
+                  src="/assets/xtalpi-rlt-two-stage-loss.webp"
+                  alt="Objectives across the two training stages"
+                  loading="lazy"
+                />
+                <figcaption>
+                  Objectives across the two training stages
+                </figcaption>
+              </figure>
+              <figure class="media">
+                <img
+                  src="/assets/xtalpi-rlt-representation-analysis.webp"
+                  alt="RL Token representation and reconstruction analysis"
+                  loading="lazy"
+                />
+                <figcaption>
+                  RL Token representation and reconstruction analysis
+                </figcaption>
+              </figure>
+            </div>
+            <div class="media-grid">
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Placement operation."
+                >
+                  <source
+                    src="/assets/xtalpi-rlt-placement-operation.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-rlt-placement-operation.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Placement operation.</figcaption>
+              </figure>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Additional manipulation run."
+                >
+                  <source
+                    src="/assets/xtalpi-rlt-manipulation-demo.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-rlt-manipulation-demo.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Additional manipulation run.</figcaption>
+              </figure>
+            </div>
+          </details>
+        </section>
+
+        <section aria-labelledby="lawam">
+          <h2 id="lawam">LaWAM · Future-state prediction</h2>
+          <p>
+            We adapted <a href="https://arxiv.org/abs/2606.15768">LaWAM</a> to
+            study whether predictions of future robot states could help detect
+            impending failures. I deployed a lightweight predictor, compared its
+            predictions with observed trajectories to support early warning and
+            replanning, and evaluated single-camera and four-camera inputs.
+          </p>
+          <div class="media-grid">
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-lawam-limited-arm-view-preview.webp"
+                aria-label="Limited robot visibility. Grasp success was 90% and placement success was 0% in this team comparison."
+              >
+                <source
+                  src="/assets/xtalpi-lawam-limited-arm-view.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-lawam-limited-arm-view.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>
+                Limited robot visibility. Grasp success was 90% and placement
+                success was 0% in this team comparison.
+              </figcaption>
+            </figure>
+            <figure class="media">
+              <video
+                controls
+                playsinline
+                preload="none"
+                poster="/assets/xtalpi-lawam-full-arm-view-preview.webp"
+                aria-label="Comparison with the robot body visible."
+              >
+                <source
+                  src="/assets/xtalpi-lawam-full-arm-view.mp4"
+                  type="video/mp4"
+                />
+                <a href="/assets/xtalpi-lawam-full-arm-view.mp4"
+                  >Download the video</a
+                >
+              </video>
+              <figcaption>Comparison with the robot body visible.</figcaption>
+            </figure>
+          </div>
+          <details>
+            <summary>Additional prediction and camera experiments</summary>
+            <div class="media-grid three">
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Offline prediction and deployment investigation."
+                >
+                  <source
+                    src="/assets/xtalpi-lawam-offline-debug.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-lawam-offline-debug.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>
+                  Offline prediction and deployment investigation.
+                </figcaption>
+              </figure>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Changing the prediction camera view."
+                >
+                  <source
+                    src="/assets/xtalpi-lawam-camera-view.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-lawam-camera-view.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>Changing the prediction camera view.</figcaption>
+              </figure>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  aria-label="Simultaneous prediction from four camera views."
+                >
+                  <source
+                    src="/assets/xtalpi-lawam-four-view-prediction.mp4"
+                    type="video/mp4"
+                  />
+                  <a href="/assets/xtalpi-lawam-four-view-prediction.mp4"
+                    >Download the video</a
+                  >
+                </video>
+                <figcaption>
+                  Simultaneous prediction from four camera views.
+                </figcaption>
+              </figure>
+            </div>
+          </details>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Xinxiang Lin · University of Macau</span>
+        <a href="mailto:Leslie.Linxinxiang@connect.um.edu.mo">Email</a>
+      </div>
+    </footer>
+  </body>
+</html>
