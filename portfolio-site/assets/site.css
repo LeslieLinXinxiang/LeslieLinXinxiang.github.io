@@ -183,30 +183,36 @@ h3 {
   gap: 1rem;
   margin-bottom: 1.35rem;
 }
-.research-list {
+.work-row {
   display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem 1.5rem;
 }
-.research-row {
-  display: grid;
-  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.25fr);
-  align-items: center;
-  gap: 1.45rem 2.3rem;
-  padding-block: 1.4rem;
+.work-list > .work-row {
+  padding-block: 1rem;
   border-top: 1px solid var(--line);
 }
-.research-row h3 {
-  margin-bottom: 0.4rem;
+.work-row > div {
+  max-width: 43rem;
 }
-.research-row h3 a {
+.work-row h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+.work-row h3 a {
   color: var(--ink);
   text-decoration: none;
 }
-.research-row h3 a:hover {
+.work-row h3 a:hover {
   color: var(--blue);
   text-decoration: underline;
 }
-.research-row p {
-  margin-bottom: 0.6rem;
+.work-row p {
+  margin-bottom: 0.42rem;
+}
+.work-row p:last-child {
+  margin-bottom: 0;
 }
 .cover {
   display: block;
@@ -246,32 +252,12 @@ figcaption,
   font-size: 0.94rem;
   font-weight: 650;
 }
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.7rem 1.25rem;
-}
 .project-cover {
   aspect-ratio: 3 / 2;
 }
 .project-cover-contained img {
   object-fit: contain;
   padding: 0.35rem;
-}
-.project-tile-link {
-  display: block;
-  color: var(--ink);
-  text-decoration: none;
-}
-.project-tile-link:hover h3 {
-  text-decoration: underline;
-}
-.project-tile h3 {
-  margin: 0.7rem 0 0.35rem;
-}
-.project-tile p {
-  color: var(--muted);
-  margin-bottom: 0;
 }
 .engineering-project {
   padding-block: 1.3rem;
@@ -280,17 +266,8 @@ figcaption,
 .engineering-project + .engineering-project {
   border-top: 1px solid var(--line);
 }
-.engineering-brief {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  align-items: center;
-  gap: 1rem 1.5rem;
-}
-.detail .engineering-brief h3 {
+.detail .engineering-project h3 {
   margin-top: 0;
-}
-.engineering-brief p:last-child {
-  margin-bottom: 0;
 }
 .site-footer {
   border-top: 1px solid var(--line);
@@ -429,13 +406,13 @@ th {
   .hero .intro {
     font-size: 1rem;
   }
-  .research-row {
-    gap: 1rem;
+  .work-row {
+    grid-template-columns: 8rem minmax(0, 1fr);
+    gap: 0.85rem;
   }
   .section {
     padding-block: 2.6rem;
   }
-  .project-grid,
   .media-grid.three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -459,15 +436,18 @@ th {
   .hero .advisor {
     margin-bottom: 0.75rem;
   }
-  .research-row,
-  .project-grid,
-  .engineering-brief,
   .media-grid,
   .media-grid.three {
     grid-template-columns: 1fr;
   }
-  .research-row {
-    padding-block: 1.2rem;
+  .work-row {
+    grid-template-columns: clamp(4.5rem, 25vw, 6rem) minmax(0, 1fr);
+  }
+  .work-row h3 {
+    font-size: 1.15rem;
+  }
+  .work-row p {
+    font-size: 0.94rem;
   }
   .detail-head {
     padding-block: 2rem 1.5rem;

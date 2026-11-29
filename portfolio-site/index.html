@@ -91,8 +91,8 @@
         <div class="section-head">
           <h2 id="research-title">Selected Research</h2>
         </div>
-        <div class="research-list">
-          <article class="research-row">
+        <div class="work-list">
+          <article class="work-row">
             <a
               class="cover diagram"
               href="/research/vlm-lgp/"
@@ -116,10 +116,11 @@
                 First author · Manuscript submitted to IEEE RA-L
               </p>
               <p>
-                VLM-LGP turns a target image into an assembly plan. Task success
-                ranged from 88% to 100% in simulation across tested settings,
-                with 50 trials per setting. We also demonstrated assembly on a
-                Franka Emika Panda.
+                A vision-language model infers part dependencies from a target
+                image, and Logic-Geometric Programming uses that graph to plan
+                assembly motions. Task success ranged from 88% to 100% in
+                simulation (50 trials per setting). We also demonstrated
+                assembly on a Franka Emika Panda.
               </p>
               <div class="links">
                 <a href="/research/vlm-lgp/">Project details</a>
@@ -127,7 +128,7 @@
               </div>
             </div>
           </article>
-          <article class="research-row">
+          <article class="work-row">
             <a
               class="cover"
               href="/research/xtalpi/"
@@ -154,14 +155,16 @@
               <p>
                 I worked on value-guided post-training, residual reinforcement
                 learning, and future-state prediction for laboratory rack
-                manipulation.
+                manipulation. On the team’s precision placement task, the
+                two-stage policy reached 92% success over 50 robot trials,
+                compared with 40% for the supervised fine-tuning baseline.
               </p>
               <div class="links">
                 <a href="/research/xtalpi/">Project details</a>
               </div>
             </div>
           </article>
-          <article class="research-row">
+          <article class="work-row">
             <a
               class="cover"
               href="/research/linkerbot/"
@@ -185,8 +188,9 @@
                 University–industry collaboration · Dec 2025–Apr 2026
               </p>
               <p>
-                A real-robot manipulation system that uses visual feedback to
-                detect failed grasps and replan.
+                I integrated vision-language task reasoning with a JAKA Zu3 arm
+                and Linkerhand O6. Visual checks detect a failed grasp and
+                trigger replanning, as shown in the robot demonstration.
               </p>
               <div class="links">
                 <a href="/research/linkerbot/">Project details</a>
@@ -208,98 +212,168 @@
           <h2 id="engineering-title">Engineering</h2>
           <a href="/engineering/">View all engineering work</a>
         </div>
-        <div class="project-grid">
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#auto-harvest">
-              <span class="cover project-cover project-cover-contained">
-                <img
-                  src="/assets/auto-harvest-preview.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>Auto Harvest</h3>
+        <div class="work-list">
+          <article class="work-row">
+            <a
+              class="cover project-cover project-cover-contained"
+              href="/engineering/#auto-harvest"
+              aria-label="Auto Harvest · Automated Part Ejection project details"
+            >
+              <img
+                src="/assets/auto-harvest-preview.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>Automated part ejection for 3D printing.</p>
+            <div>
+              <h3>
+                <a href="/engineering/#auto-harvest"
+                  >Auto Harvest · Automated Part Ejection</a
+                >
+              </h3>
+              <p>
+                I used geometric planning to choose grasps and approach poses
+                for a robot that removes finished prints, allowing the printer
+                to start its next job unattended. The plans account for both
+                collisions and reachability.
+              </p>
+            </div>
           </article>
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#five-bar">
-              <span class="cover project-cover">
-                <img
-                  src="/assets/five-bar.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>Five-Bar Balancing Robot</h3>
+          <article class="work-row">
+            <a
+              class="cover project-cover"
+              href="/engineering/#five-bar"
+              aria-label="Five-Bar Wheel-Legged Balancing Robot project details"
+            >
+              <img
+                src="/assets/five-bar.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>
-              A wheel-legged platform built to test balance control on hardware.
-            </p>
+            <div>
+              <h3>
+                <a href="/engineering/#five-bar"
+                  >Five-Bar Wheel-Legged Balancing Robot</a
+                >
+              </h3>
+              <p>
+                I designed the linkage and drivetrain, derived a dynamics model
+                from CAD, and tuned LQR and virtual model controllers on the
+                physical prototype.
+              </p>
+            </div>
           </article>
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#bipedal-humanoid">
-              <span class="cover project-cover project-cover-contained">
-                <img
-                  src="/assets/bipedal-platform.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>Bipedal Humanoid</h3>
+          <article class="work-row">
+            <a
+              class="cover project-cover project-cover-contained"
+              href="/engineering/#bipedal-humanoid"
+              aria-label="Bipedal Humanoid · Mechatronics and Locomotion project details"
+            >
+              <img
+                src="/assets/bipedal-platform.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>
-              Joint module design and locomotion deployment with Leaderdrive.
-            </p>
+            <div>
+              <h3>
+                <a href="/engineering/#bipedal-humanoid"
+                  >Bipedal Humanoid · Mechatronics and Locomotion</a
+                >
+              </h3>
+              <p class="meta">Industry collaboration with Leaderdrive</p>
+              <p>
+                I contributed to joint module design and helped deploy
+                locomotion algorithms on the bipedal robot.
+              </p>
+            </div>
           </article>
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#mova">
-              <span class="cover project-cover">
-                <img
-                  src="/assets/mova-2.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>MOVA 1000/600</h3>
+          <article class="work-row">
+            <a
+              class="cover project-cover"
+              href="/engineering/#mova"
+              aria-label="MOVA 1000/600 · Robotic Lawn Mower project details"
+            >
+              <img
+                src="/assets/mova-2.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>
-              Cutting deck design and testing for Dreame’s robotic lawn mower.
-            </p>
+            <div>
+              <h3>
+                <a href="/engineering/#mova"
+                  >MOVA 1000/600 · Robotic Lawn Mower</a
+                >
+              </h3>
+              <p class="meta">Dreame · 2024–2025 · 250,000+ units shipped</p>
+              <p>
+                I led mechanical work on the cutting deck from prototype to mass
+                production, including dynamic balancing, IPX6 sealing, and
+                vibration compensation.
+              </p>
+            </div>
           </article>
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#blade">
-              <span class="cover project-cover">
-                <img
-                  src="/assets/blade-1.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>EcoFlow BLADE</h3>
+          <article class="work-row">
+            <a
+              class="cover project-cover"
+              href="/engineering/#blade"
+              aria-label="EcoFlow BLADE · Robotic Lawn Mower and Lawn Cleaner project details"
+            >
+              <img
+                src="/assets/blade-1.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>
-              Lawn-cleaner subassembly design and gearbox durability testing.
-            </p>
+            <div>
+              <h3>
+                <a href="/engineering/#blade"
+                  >EcoFlow BLADE · Robotic Lawn Mower and Lawn Cleaner</a
+                >
+              </h3>
+              <p class="meta">
+                EcoFlow · 2022–2023 · CES Innovation Award 2023
+              </p>
+              <p>
+                I led work on the lawn-cleaner subassembly and built a test rig
+                to diagnose failures. Changing the worm-gear material extended
+                gearbox service life by 40%.
+              </p>
+            </div>
           </article>
-          <article class="project-tile">
-            <a class="project-tile-link" href="/engineering/#constant-force">
-              <span class="cover project-cover project-cover-contained">
-                <img
-                  src="/assets/constant-force.webp"
-                  loading="lazy"
-                  decoding="async"
-                  alt=""
-                />
-              </span>
-              <h3>Constant-Force Lift</h3>
+          <article class="work-row">
+            <a
+              class="cover project-cover project-cover-contained"
+              href="/engineering/#constant-force"
+              aria-label="Constant-Force Lifting Mechanism project details"
+            >
+              <img
+                src="/assets/constant-force.webp"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
             </a>
-            <p>A spring and cam mechanism for one-handed height adjustment.</p>
+            <div>
+              <h3>
+                <a href="/engineering/#constant-force"
+                  >Constant-Force Lifting Mechanism</a
+                >
+              </h3>
+              <p class="meta">Laifen · 2023–2024</p>
+              <p>
+                A Scotch yoke, cam, and coil spring counterbalance the load for
+                one-handed height adjustment. The mechanism was used in five
+                products in development.
+              </p>
+            </div>
           </article>
         </div>
       </section>
