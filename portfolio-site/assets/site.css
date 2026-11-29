@@ -118,7 +118,7 @@ h3 {
 }
 .hero-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(12rem, 16.5rem);
+  grid-template-columns: minmax(0, 1fr) 19.5rem;
   align-items: center;
   gap: clamp(2.5rem, 8vw, 7rem);
   padding-block: clamp(2.75rem, 7vw, 5.3rem);
@@ -129,6 +129,11 @@ h3 {
 .hero .affiliation {
   color: var(--blue);
   font-weight: 620;
+  margin-bottom: 0.25rem;
+}
+.hero .advisor {
+  color: var(--muted);
+  font-size: 0.94rem;
   margin-bottom: 1.3rem;
 }
 .hero .intro {
@@ -140,6 +145,8 @@ h3 {
   max-width: 36rem;
 }
 .hero .portrait {
+  width: min(100%, 16.5rem);
+  margin-inline: auto;
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center 49%;
@@ -148,11 +155,20 @@ h3 {
 .hero .portrait-links {
   display: flex;
   justify-content: center;
-  gap: 0.55rem;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.4rem;
   margin-top: 0.65rem;
   color: var(--muted);
-  font-size: 0.94rem;
+  font-size: 0.85rem;
   font-weight: 650;
+  text-align: center;
+}
+.hero .portrait-email {
+  overflow-wrap: anywhere;
+}
+.hero .portrait-social {
+  display: inline-flex;
+  gap: 0.4rem;
 }
 .section {
   padding-block: 3.5rem;
@@ -374,7 +390,11 @@ th {
   }
   .hero-inner {
     gap: 1.4rem;
-    grid-template-columns: minmax(0, 1fr) minmax(7rem, 30%);
+    grid-template-columns: 1fr;
+  }
+  .hero .portrait {
+    width: 9rem;
+    aspect-ratio: 1;
   }
   .hero .intro {
     font-size: 1rem;
@@ -402,13 +422,10 @@ th {
     padding-block: 2rem;
     gap: 1rem;
   }
-  .hero .portrait-profile {
+  .hero .portrait {
     width: 7.5rem;
   }
-  .hero .portrait {
-    aspect-ratio: 1;
-  }
-  .hero .affiliation {
+  .hero .advisor {
     margin-bottom: 0.75rem;
   }
   .research-row,
