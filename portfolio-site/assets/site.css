@@ -155,20 +155,22 @@ h3 {
 .hero .portrait-links {
   display: flex;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 0.15rem 0.4rem;
-  margin-top: 0.65rem;
-  color: var(--muted);
-  font-size: 0.85rem;
-  font-weight: 650;
-  text-align: center;
+  gap: 0.25rem;
+  margin-top: 0.4rem;
 }
-.hero .portrait-email {
-  overflow-wrap: anywhere;
+.hero .portrait-links a {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.45rem;
 }
-.hero .portrait-social {
-  display: inline-flex;
-  gap: 0.4rem;
+.hero .portrait-links a:hover {
+  background: var(--line);
+}
+.hero .portrait-links img {
+  width: 1.375rem;
+  height: 1.375rem;
 }
 .section {
   padding-block: 3.5rem;
