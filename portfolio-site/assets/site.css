@@ -248,18 +248,48 @@ figcaption,
 }
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.7rem 1.25rem;
 }
-.project-note {
-  border: 1px solid var(--line);
-  padding: 1.25rem;
-  border-radius: 0.45rem;
+.project-cover {
+  aspect-ratio: 3 / 2;
 }
-.project-note h3 {
-  margin-bottom: 0.45rem;
+.project-cover-contained img {
+  object-fit: contain;
+  padding: 0.35rem;
 }
-.project-note p {
+.project-tile-link {
+  display: block;
+  color: var(--ink);
+  text-decoration: none;
+}
+.project-tile-link:hover h3 {
+  text-decoration: underline;
+}
+.project-tile h3 {
+  margin: 0.7rem 0 0.35rem;
+}
+.project-tile p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+.engineering-project {
+  padding-block: 1.3rem;
+  scroll-margin-top: 0.5rem;
+}
+.engineering-project + .engineering-project {
+  border-top: 1px solid var(--line);
+}
+.engineering-brief {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+.detail .engineering-brief h3 {
+  margin-top: 0;
+}
+.engineering-brief p:last-child {
   margin-bottom: 0;
 }
 .site-footer {
@@ -405,6 +435,7 @@ th {
   .section {
     padding-block: 2.6rem;
   }
+  .project-grid,
   .media-grid.three {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -430,6 +461,7 @@ th {
   }
   .research-row,
   .project-grid,
+  .engineering-brief,
   .media-grid,
   .media-grid.three {
     grid-template-columns: 1fr;

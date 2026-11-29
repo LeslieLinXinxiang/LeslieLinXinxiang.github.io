@@ -63,133 +63,199 @@
 
         <section aria-labelledby="personal">
           <h2 id="personal">Personal projects</h2>
-          <h3>Auto Harvest · Automated Part Ejection for 3D Printing</h3>
-          <p>
-            The system removes finished parts so a printer can start the next
-            job unattended. I used geometric planning to choose grasps and
-            approach poses subject to collision and reachability constraints.
-          </p>
-          <details>
-            <summary>Part ejection demonstration</summary>
-            <figure class="media">
-              <video
-                controls
-                playsinline
-                preload="none"
-                aria-label="Removing a finished part from the printer."
+          <article
+            class="engineering-project"
+            id="auto-harvest"
+            aria-labelledby="auto-harvest-title"
+          >
+            <div class="engineering-brief">
+              <a
+                class="cover project-cover project-cover-contained"
+                href="/assets/auto-harvest-preview.webp"
               >
-                <source src="/assets/auto-harvest.mp4" type="video/mp4" />
-                <a href="/assets/auto-harvest.mp4">Download the video</a>
-              </video>
-              <figcaption>
-                Removing a finished part from the printer.
-              </figcaption>
-            </figure>
-          </details>
-          <h3>Five-Bar Wheel-Legged Balancing Robot</h3>
-          <p>
-            I designed the linkage, drivetrain, and motor configuration, built a
-            dynamics model from CAD, and tuned LQR and virtual model controllers
-            on the physical robot.
-          </p>
-          <details>
-            <summary>Robot photograph</summary>
-            <figure class="media">
-              <img
-                src="/assets/five-bar.webp"
-                alt="Five-bar wheel-legged balancing robot hardware."
-                loading="lazy"
-              />
-              <figcaption>
-                Five-bar wheel-legged balancing robot hardware.
-              </figcaption>
-            </figure>
-          </details>
+                <img
+                  src="/assets/auto-harvest-preview.webp"
+                  alt="A robot reaches into the 3D printer to remove a finished part"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div>
+                <h3 id="auto-harvest-title">
+                  Auto Harvest · Automated Part Ejection for 3D Printing
+                </h3>
+                <p>
+                  The system removes finished parts so a printer can start the
+                  next job unattended. I used geometric planning to choose
+                  grasps and approach poses subject to collision and
+                  reachability constraints.
+                </p>
+              </div>
+            </div>
+            <details>
+              <summary>Part ejection demonstration</summary>
+              <figure class="media">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  poster="/assets/auto-harvest-preview.webp"
+                  aria-label="Removing a finished part from the printer."
+                >
+                  <source src="/assets/auto-harvest.mp4" type="video/mp4" />
+                  <a href="/assets/auto-harvest.mp4">Download the video</a>
+                </video>
+                <figcaption>
+                  Removing a finished part from the printer.
+                </figcaption>
+              </figure>
+            </details>
+          </article>
+          <article
+            class="engineering-project"
+            id="five-bar"
+            aria-labelledby="five-bar-title"
+          >
+            <div class="engineering-brief">
+              <a class="cover project-cover" href="/assets/five-bar.webp">
+                <img
+                  src="/assets/five-bar.webp"
+                  alt="Five-bar wheel-legged robot prototype on a workbench"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div>
+                <h3 id="five-bar-title">
+                  Five-Bar Wheel-Legged Balancing Robot
+                </h3>
+                <p>
+                  I designed the linkage, drivetrain, and motor configuration,
+                  built a dynamics model from CAD, and tuned LQR and virtual
+                  model controllers on the physical robot.
+                </p>
+              </div>
+            </div>
+          </article>
         </section>
 
         <section aria-labelledby="industry">
           <h2 id="industry">Industry experience</h2>
-          <h3>Bipedal Humanoid · Mechatronics and Locomotion</h3>
-          <p class="meta">Industry collaboration with Leaderdrive</p>
-          <p>
-            I worked on joint module design for a bipedal platform and helped
-            deploy locomotion algorithms on the physical robot.
-          </p>
-          <details>
-            <summary>Bipedal platform photograph</summary>
-            <figure class="media">
-              <img
-                src="/assets/bipedal-platform.webp"
-                alt="Bipedal platform developed in collaboration with Leaderdrive."
-                loading="lazy"
-              />
-              <figcaption>
-                Bipedal platform developed in collaboration with Leaderdrive.
-              </figcaption>
-            </figure>
-          </details>
-          <h3>MOVA 1000/600 · Robotic Lawn Mower</h3>
-          <p class="meta">Dreame · 2024–2025 · 250,000+ units shipped</p>
-          <p>
-            I led mechanical work on the cutting deck through prototype, pilot
-            run, and mass production. This included structural design, dynamic
-            balancing, IPX6 sealing, and vibration compensation.
-          </p>
-          <details>
-            <summary>MOVA design and testing images</summary>
-            <div class="media-grid">
-              <figure class="media">
+          <article
+            class="engineering-project"
+            id="bipedal-humanoid"
+            aria-labelledby="bipedal-humanoid-title"
+          >
+            <div class="engineering-brief">
+              <a
+                class="cover project-cover project-cover-contained"
+                href="/assets/bipedal-platform.webp"
+              >
                 <img
-                  src="/assets/mova-1.webp"
-                  alt="MOVA cutting deck project image."
+                  src="/assets/bipedal-platform.webp"
+                  alt="Bipedal humanoid prototype inside a test rig"
                   loading="lazy"
+                  decoding="async"
                 />
-                <figcaption>MOVA cutting deck project image.</figcaption>
-              </figure>
-              <figure class="media">
+              </a>
+              <div>
+                <h3 id="bipedal-humanoid-title">
+                  Bipedal Humanoid · Mechatronics and Locomotion
+                </h3>
+                <p class="meta">Industry collaboration with Leaderdrive</p>
+                <p>
+                  I worked on joint module design for a bipedal platform and
+                  helped deploy locomotion algorithms on the physical robot.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article
+            class="engineering-project"
+            id="mova"
+            aria-labelledby="mova-title"
+          >
+            <div class="engineering-brief">
+              <a class="cover project-cover" href="/assets/mova-2.webp">
                 <img
                   src="/assets/mova-2.webp"
-                  alt="MOVA prototype and development image."
+                  alt="Close-up of the MOVA robotic lawn mower cutting deck on grass"
                   loading="lazy"
+                  decoding="async"
                 />
-                <figcaption>MOVA prototype and development image.</figcaption>
-              </figure>
-              <figure class="media">
-                <img
-                  src="/assets/mova-3.webp"
-                  alt="MOVA engineering reference."
-                  loading="lazy"
-                />
-                <figcaption>MOVA engineering reference.</figcaption>
-              </figure>
-              <figure class="media">
-                <img
-                  src="/assets/mova-4.webp"
-                  alt="MOVA platform project image."
-                  loading="lazy"
-                />
-                <figcaption>MOVA platform project image.</figcaption>
-              </figure>
+              </a>
+              <div>
+                <h3 id="mova-title">MOVA 1000/600 · Robotic Lawn Mower</h3>
+                <p class="meta">Dreame · 2024–2025 · 250,000+ units shipped</p>
+                <p>
+                  I led mechanical work on the cutting deck through prototype,
+                  pilot run, and mass production. This included structural
+                  design, dynamic balancing, IPX6 sealing, and vibration
+                  compensation.
+                </p>
+              </div>
             </div>
-          </details>
-          <h3>BLADE · Robotic Lawn Mower &amp; Lawn Cleaner</h3>
-          <p class="meta">EcoFlow · 2022–2023 · CES Innovation Award 2023</p>
-          <p>
-            I led work on the lawn-cleaner subassembly and built a test rig to
-            identify failure modes. A worm-gear material change extended gearbox
-            service life by 40%.
-          </p>
-          <details>
-            <summary>BLADE design and testing images</summary>
-            <div class="media-grid">
-              <figure class="media">
+            <details>
+              <summary>More MOVA design and testing images</summary>
+              <div class="media-grid">
+                <figure class="media">
+                  <img
+                    src="/assets/mova-1.webp"
+                    alt="MOVA cutting deck project image."
+                    loading="lazy"
+                  />
+                  <figcaption>MOVA cutting deck project image.</figcaption>
+                </figure>
+                <figure class="media">
+                  <img
+                    src="/assets/mova-3.webp"
+                    alt="MOVA engineering reference."
+                    loading="lazy"
+                  />
+                  <figcaption>MOVA engineering reference.</figcaption>
+                </figure>
+                <figure class="media">
+                  <img
+                    src="/assets/mova-4.webp"
+                    alt="MOVA platform project image."
+                    loading="lazy"
+                  />
+                  <figcaption>MOVA platform project image.</figcaption>
+                </figure>
+              </div>
+            </details>
+          </article>
+          <article
+            class="engineering-project"
+            id="blade"
+            aria-labelledby="blade-title"
+          >
+            <div class="engineering-brief">
+              <a class="cover project-cover" href="/assets/blade-1.webp">
                 <img
                   src="/assets/blade-1.webp"
-                  alt="BLADE engineering project image."
+                  alt="Underside view of the EcoFlow BLADE robotic mower assembly"
                   loading="lazy"
+                  decoding="async"
                 />
-                <figcaption>BLADE engineering project image.</figcaption>
-              </figure>
+              </a>
+              <div>
+                <h3 id="blade-title">
+                  BLADE · Robotic Lawn Mower &amp; Lawn Cleaner
+                </h3>
+                <p class="meta">
+                  EcoFlow · 2022–2023 · CES Innovation Award 2023
+                </p>
+                <p>
+                  I led work on the lawn-cleaner subassembly and built a test
+                  rig to identify failure modes. A worm-gear material change
+                  extended gearbox service life by 40%.
+                </p>
+              </div>
+            </div>
+            <details>
+              <summary>Additional BLADE testing image</summary>
+
               <figure class="media">
                 <img
                   src="/assets/blade-2.webp"
@@ -198,27 +264,39 @@
                 />
                 <figcaption>BLADE product and development image.</figcaption>
               </figure>
+            </details>
+          </article>
+          <article
+            class="engineering-project"
+            id="constant-force"
+            aria-labelledby="constant-force-title"
+          >
+            <div class="engineering-brief">
+              <a
+                class="cover project-cover project-cover-contained"
+                href="/assets/constant-force.webp"
+              >
+                <img
+                  src="/assets/constant-force.webp"
+                  alt="Patent drawing of the constant-force lifting mechanism"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
+              <div>
+                <h3 id="constant-force-title">
+                  Constant-Force Lifting Mechanism
+                </h3>
+                <p class="meta">
+                  Laifen · 2023–2024 · Used in five products in development
+                </p>
+                <p>
+                  A Scotch yoke, cam, and coil spring counterbalance the load
+                  for one-handed height adjustment.
+                </p>
+              </div>
             </div>
-          </details>
-          <h3>Constant-Force Lifting Mechanism</h3>
-          <p class="meta">
-            Laifen · 2023–2024 · Used in five products in development
-          </p>
-          <p>
-            A Scotch yoke, cam, and coil spring counterbalance the load for
-            one-handed height adjustment.
-          </p>
-          <details>
-            <summary>Mechanism image</summary>
-            <figure class="media">
-              <img
-                src="/assets/constant-force.webp"
-                alt="Constant-force lifting mechanism."
-                loading="lazy"
-              />
-              <figcaption>Constant-force lifting mechanism.</figcaption>
-            </figure>
-          </details>
+          </article>
         </section>
 
         <section aria-labelledby="patents">
